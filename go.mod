@@ -3,7 +3,7 @@ module github.com/go-wasmcontainers/build
 go 1.27.4
 
 require (
-	github.com/go-wasmcontainers/engine v0.52.3
+	github.com/go-wasmcontainers/engine v0.53.6
 	github.com/spf13/cobra v1.10.2
 )
 
